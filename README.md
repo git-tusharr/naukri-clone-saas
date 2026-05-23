@@ -1,1 +1,1 @@
-# naukri-clone-saas
+# CareerHub-saas
